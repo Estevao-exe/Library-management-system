@@ -1,12 +1,16 @@
 # 📚 Library Management System
 
-\<p align="center">
-&#x20; \<strong>Academic Project | Computer Science — 2nd Semester\</strong>
-\</p>
+<p align="center">
+  <strong>Academic Project | Computer Science — 2nd Semester</strong>
+</p>
 
-\<p align="center">   Choose your preferred language / Escolha seu idioma: \</p>
+<p align="center">
+  Choose your preferred language / Escolha seu idioma:
+</p>
 
-\<p align="center">   🇧🇷 \*\*[Português]\(README.pt-BR.md)\*\*    \&nbsp; | \&nbsp;   🇺🇸 \*\*[English]\(README.en.md)\*\* \</p>
+<p align="center">
+  🇧🇷 **[Português](README.pt-BR.md)** &nbsp; | &nbsp; 🇺🇸 **[English](README.en.md)**
+</p>
 
 ---
 
