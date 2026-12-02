@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  🇧🇷 **[Português](README.pt-BR.md)** &nbsp; | &nbsp; 🇺🇸 **[English](README.en.md)**
+  🇧🇷 [Português](README.pt-BR.md) **Portugues** &nbsp; | &nbsp; 🇺🇸 [English](README.en.md) **English**
 </p>
 
 ---
