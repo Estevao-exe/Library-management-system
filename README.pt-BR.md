@@ -1,3 +1,8 @@
+<p align="right">
+  
+  🇧🇷 Português | <a href="README.en.md">🇺🇸 English</a> | <a href="README.md">🏠 Início</a>
+</p>
+
 # 📚 Library Management System | Sistema de Gerenciamento de Biblioteca
 
 <p align="center">
@@ -5,7 +10,7 @@
 </p>
 
 <p align="center">
-  A practical project developed to apply the knowledge acquired throughout the second semester of Computer Science.
+  É um projeto pratico sobre as tecnologias que estudei no 2°Semestre de ciências da computação.
 </p>
 
 ### 🇧🇷 Português
@@ -70,15 +75,7 @@ DDL, DML e DQL.
 
 Triggers e funções.
 
-### 🌐 3. Desenvolvimento Front-end
-
-Criação de uma interface web para interação com o sistema.
-
-HTML5: estrutura e organização das páginas.
-
-CSS3: estilização e identidade visual.
-
-JavaScript: interatividade e manipulação de dados.
+---
 
 ### ⚖️ 4. Legislação e Tecnologia
 
@@ -148,16 +145,6 @@ Aplicação
 
 *Manipulação e consulta de dados*
 
-**HTML5**
-
-*Estrutura da interface*
-
-**CSS3**
-
-*Estilização*
-
-**JavaScript**
-
 *Interatividade*
 
 **Git**
@@ -184,11 +171,6 @@ library-management-system/
 │
 ├── src/
 │   └── C/
-│
-├── frontend/
-│   ├── index.html
-│   ├── css/
-│   └── js/
 │
 ├── docs/
 │
