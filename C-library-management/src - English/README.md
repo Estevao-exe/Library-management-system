@@ -12,25 +12,25 @@ A command-line library management system built in C that implements complete **C
 
 ## Project Structure
 
-This repository includes both a **modular version** (recommended) and a **single-file version**:
+This repository includes both a **modular version** and a **single-file version**:
 
 ```text
-├── src/
-│   ├── include/
-│   │   └── book.h       # Book struct definition, constants, and function prototypes
-│   └── book.c           # Core CRUD function implementations
+├── book.h               # Book struct definition, constants, and function prototypes
+├── book.c               # Core CRUD function implementations
 ├── main.c               # Entry point and interactive CLI menu (modular version)
 └── main_single_file.c   # Standalone single-file version
 ```
 
+---
+
 ## Getting Started
 Prerequisites
-You need a C compiler such as GCC or Clang installed on your system.
+You need a C compiler such as GCC or Clang, or an online C environment like OneCompiler.
 
-Compilation & Execution
+### Compilation & Execution
 Option 1: Modular Version
 
-## Bash
+### Bash
 
 gcc main.c src/book.c -o library
 
@@ -72,6 +72,7 @@ Once running, navigate through the interactive terminal menu by entering the cor
 [5] Delete book
 [0] Exit
 ```
+---
 
-# License
-This project is open-source and available for educational purposes.
+# ⚖License
+*This project is open-source and available for educational purposes.*
