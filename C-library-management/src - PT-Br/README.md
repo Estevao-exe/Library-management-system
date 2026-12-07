@@ -1,3 +1,15 @@
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linguagem-C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow?style=for-the-badge" alt="Em desenvolvimento"/>
+  <img src="https://img.shields.io/badge/Projeto-Acadêmico-blueviolet?style=for-the-badge" alt="Projeto acadêmico"/>
+</p>
+
 # Sistema de Gerenciamento de Biblioteca (CRUD em C)
 
 Um sistema de gerenciamento de biblioteca em linha de comando desenvolvido em C que implementa operações completas de **CRUD** (Cadastrar, Listar, Buscar, Editar e Deletar) utilizando vetores de `struct` em memória.
