@@ -11,9 +11,6 @@
   <img src="https://img.shields.io/badge/Project-Academic-blueviolet?style=for-the-badge" alt="Academic Project"/>
 </p>
 
-<p align="center">
-  <a href="README.pt-BR.md">🇧🇷 Português</a> | 🇺🇸 English | <a href="../README.md">🏠 Home</a>
-</p>
 
 ---
 
