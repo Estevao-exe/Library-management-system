@@ -1,6 +1,10 @@
-## 🇺🇸 English
+<p align="left">
+  <a href="README.pt-BR.md">🇧🇷 Português</a> | 🇺🇸 English | <a href="README.md">🏠 Home</a>
+</p>
 
-# 📖 About the Project
+# 📚 Library Management System
+
+## 📖 About the Project
 
 The Library Management System is an academic project developed to put into practice the knowledge acquired during the second semester of my Computer Science degree.
 
@@ -34,6 +38,8 @@ Sorting algorithms (Bubble Sort).
 
 CRUD operations.
 
+---
+
 ## 🗄️ 2. Database Management
 
 Planning and developing the database structure for storing library information.
@@ -60,13 +66,7 @@ DDL, DML, and DQL.
 
 Triggers and functions.
 
-## 🌐 3. Front-end Development
-
-Building a web interface for interacting with the system.
-
-HTML5: page structure and organization.
-
-CSS3: styling and visual design.
+---
 
 JavaScript: interactivity and data manipulation.
 
@@ -142,15 +142,6 @@ SQL
 
 Data manipulation and queries
 
-HTML5
-
-Interface structure
-
-CSS3
-
-Styling
-
-JavaScript
 
 Interactivity
 
@@ -176,11 +167,6 @@ library-management-system/
 │
 ├── src/
 │   └── C/
-│
-├── frontend/
-│   ├── index.html
-│   ├── css/
-│   └── js/
 │
 ├── docs/
 │
