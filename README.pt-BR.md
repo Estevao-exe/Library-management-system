@@ -3,7 +3,7 @@
   🇧🇷 Português | <a href="README.en.md">🇺🇸 English</a> | <a href="README.md">🏠 Início</a>
 </p>
 
-# 📚 Library Management System | Sistema de Gerenciamento de Biblioteca
+# 📚 Sistema de Gerenciamento de Biblioteca | Library Management System
 
 <p align="center">
   <strong>Academic Project • Computer Science • 2nd Semester</strong>
