@@ -1,0 +1,125 @@
+-- =====================================================
+-- 9. SQL QUERIES
+-- =====================================================
+
+-- 9.1 Books and their respective authors.
+-- Concatenate author names so each book appears on one row.
+
+SELECT book.title AS 'Title', GROUP_CONCAT(author.name SEPARATOR ', ') AS 'Authors'
+FROM book
+JOIN book_author ON book.book_id = book_author.book_id
+JOIN author ON author.author_id = book_author.author_id
+GROUP BY book.book_id, book.title;
+
+-- 9.2 Romance books, from oldest to newest.
+
+SELECT title AS 'Title', genre AS 'Genre', publication_year AS 'Year', quantity AS 'Quantity'
+FROM book
+WHERE genre = 'Romance'
+ORDER BY publication_year ASC;
+
+-- 9.3 Books with no copies available.
+
+SELECT title AS 'Title', genre AS 'Genre', publication_year AS 'Year', quantity AS 'Quantity'
+FROM book
+WHERE quantity = 0;
+
+-- 9.4 Reader, book title, and loan date.
+
+SELECT reader.name AS 'Reader Name', book.title AS 'Title', loan.loan_date AS 'Loan Date'
+FROM loan
+JOIN reader ON loan.reader_id = reader.reader_id
+JOIN book ON loan.book_id = book.book_id;
+
+-- 9.5 Number of loans per book.
+
+SELECT book.title AS 'Title', COUNT(loan.loan_id) AS 'Loans'
+FROM book
+LEFT JOIN loan ON loan.book_id = book.book_id
+GROUP BY book.book_id, book.title
+ORDER BY book.title;
+
+-- 9.6 Number of authors per book.
+
+SELECT book.title AS 'Title', COUNT(book_author.author_id) AS 'Number of Authors'
+FROM book
+LEFT JOIN book_author ON book_author.book_id = book.book_id
+GROUP BY book.book_id, book.title
+ORDER BY book.title;
+
+-- 9.7 Two readers with the most loans.
+
+SELECT reader.name AS 'Reader', COUNT(loan.loan_id) AS 'Number of Loans'
+FROM reader
+JOIN loan ON loan.reader_id = reader.reader_id
+GROUP BY reader.reader_id, reader.name
+ORDER BY COUNT(loan.loan_id) DESC,
+         reader.name ASC
+LIMIT 2;
+
+-- 9.8 Most loaned book.
+
+SELECT book.title AS 'Title', COUNT(loan.loan_id) AS 'Loans'
+FROM book
+LEFT JOIN loan ON loan.book_id = book.book_id
+GROUP BY book.book_id, book.title
+ORDER BY COUNT(loan.loan_id) DESC,
+         book.title ASC
+LIMIT 1;
+
+-- 9.9 Readers with no loans.
+
+SELECT reader.name AS 'Reader', COUNT(loan.loan_id) AS 'Loans'
+FROM reader
+LEFT JOIN loan ON loan.reader_id = reader.reader_id
+GROUP BY reader.reader_id, reader.name
+HAVING COUNT(loan.loan_id) = 0;
+
+-- 9.10 Return a book.
+-- The trigger automatically returns the copy to inventory.
+
+UPDATE loan
+SET return_date = '2024-04-01'
+WHERE loan_id = 4
+  AND return_date IS NULL;
+
+-- 9.11 Books that have never been loaned.
+
+SELECT book.title AS 'Title'
+FROM book
+LEFT JOIN loan ON book.book_id = loan.book_id
+WHERE loan.loan_id IS NULL;
+
+
+-- 9.12 Books with currently open loans.
+
+SELECT book.title AS 'Title', COUNT(loan.loan_id) AS 'Open Loans'
+FROM book
+JOIN loan ON book.book_id = loan.book_id
+WHERE loan.return_date IS NULL
+GROUP BY book.book_id, book.title;
+
+-- 9.13 Open and overdue loans.
+-- Loan period: 14 days.
+
+SELECT reader.name AS 'Reader', book.title AS 'Title', loan.loan_date AS 'Loan Date',
+    DATE_ADD(loan.loan_date, INTERVAL 14 DAY) AS 'Due Date'
+FROM loan
+JOIN reader ON reader.reader_id = loan.reader_id
+JOIN book ON book.book_id = loan.book_id
+WHERE loan.return_date IS NULL
+  AND DATE_ADD(loan.loan_date, INTERVAL 14 DAY) < CURDATE();
+
+-- Books that have never been loaned: title and genre.
+SELECT book.title AS 'Title', book.genre AS 'Genre', COUNT(loan.loan_id) AS 'Loan Count'
+FROM book
+LEFT JOIN loan ON loan.book_id = book.book_id
+WHERE loan.loan_date IS NULL
+GROUP BY book.book_id, book.title, book.genre;
+
+-- Number of books per author.
+SELECT author.name AS 'Author', COUNT(book_author.book_id) AS 'Number of Books'
+FROM author
+LEFT JOIN book_author ON book_author.author_id = author.author_id
+GROUP BY author.author_id, author.name
+ORDER BY author.name;
