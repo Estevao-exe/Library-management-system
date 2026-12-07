@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <string.h>
-#include "src/include/book.h"
+#include "book.h"
 
 // Display book details
 void showBook(Book book) {
