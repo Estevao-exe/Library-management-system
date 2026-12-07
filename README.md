@@ -1,3 +1,4 @@
+
 # 📚 Library Management System
 
 <p align="center">
@@ -9,7 +10,9 @@
 </p>
 
 <p align="center">
-  🇧🇷 [Português](README.pt-BR.md) **Portugues** &nbsp; | &nbsp; 🇺🇸 [English](README.en.md) **English**
+  🇧🇷 <a href="README.pt-BR.md">Português</a>
+  &nbsp; | &nbsp;
+  🇺🇸 <a href="README.en.md">English</a>
 </p>
 
 ---
