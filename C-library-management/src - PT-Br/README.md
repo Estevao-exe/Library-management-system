@@ -30,7 +30,7 @@ Esta pasta contém tanto a **versão modular** quanto a **versão em arquivo ún
 ├── livro.h              # Definição da struct Livro, constantes e protótipos das funções
 ├── livro.c              # Implementação das funções principais de CRUD
 ├── main.c               # Ponto de entrada e menu interativo no terminal (versão modular)
-└── main_single_file.c   # Versão independente em arquivo único (caso aplicável)
+└── TodoCodigo.c   # Versão independente em arquivo único (caso aplicável)
 ```
 
 ## Como Executar
