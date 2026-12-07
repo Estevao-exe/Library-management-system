@@ -314,6 +314,7 @@ database/
 ### Pré-requisitos
 - **MySQL** instalado.
 - **MySQL Workbench** ou outro ambiente compatível com MySQL.
+- Ou em um GDB como o **OneCompiler** ou **GDB Online Debugger**, abra-o e coloque o arquivo "FullCode.sql" nele e rode
 
 ### Passos para execução
 1. Clone ou baixe o repositório.
