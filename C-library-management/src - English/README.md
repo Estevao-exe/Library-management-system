@@ -27,8 +27,9 @@ This repository includes both a **modular version** and a **single-file version*
 Prerequisites
 You need a C compiler such as GCC or Clang, or an online C environment like OneCompiler.
 
+
 ### Compilation & Execution
-Option 1: Modular Version
+**Option 1**: Modular Version
 
 ### Bash
 
@@ -36,12 +37,15 @@ gcc main.c src/book.c -o library
 
 ./library
 
-Option 2: Single-File Version
+**Option 2**: Single-File Version
 
 ### Bash
 gcc main_single_file.c -o library
 ./library
+
 **Note (Windows): Run library.exe in PowerShell or Command Prompt after compiling.**
+
+---
 
 ### Data Model
 Each book record follows the Book structure defined in book.h:
@@ -56,9 +60,11 @@ typedef struct {
     int quantity;
 } Book;
 ```
+---
 
-Usage
+### Usage
 Once running, navigate through the interactive terminal menu by entering the corresponding option number:
+---
 
 ### Plaintext
 
